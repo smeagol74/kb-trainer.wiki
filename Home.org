@@ -8,5 +8,5 @@ Here will be collected the all knowledge base for the trainer software.
 
 * Language / Язык
 
-- [[en/Index][English]]
-- [[ru/Index][Русский]]
+- [[./en/Index.org][English]]
+- [[./ru/Index.org][Русский]]
