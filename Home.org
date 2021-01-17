@@ -1,1 +1,12 @@
-Welcome to the kb-trainer wiki!
+* Multilanguage KB-Trainer Knowledge Base
+
+Here will be collected the all knowledge base for the trainer software.
+
+* Многоязычная база знаний KB-Trainer
+
+Здесь будет собрана вся полезная информация о тренажёре.
+
+* Language / Язык
+
+- [[en][English]]
+- [[ru][Русский]]
